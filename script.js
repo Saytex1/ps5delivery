@@ -126,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const date = document.getElementById('date').value;
     const duration = document.getElementById('duration').value;
 
-    const packNames = { solo: 'Pack Solo (80 DH/jour)', duo: 'Pack Duo (100 DH/jour)', squad: 'Pack Squad (140 DH/jour)' };
+    const packNames = { solo: 'Pack Solo (120 DH/jour)', duo: 'Pack Duo (140 DH/jour)', squad: 'Pack Squad (180 DH/jour)' };
 
     // Build WhatsApp message
     const message = encodeURIComponent(
